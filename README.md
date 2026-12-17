@@ -2,7 +2,7 @@
 
 Evaluación Final Transversal · Semana 9 · Desarrollo de Aplicaciones Móviles I (PMY2201)
 
-**Autor:** Nicolás Ariel · Duoc UC
+**Autor:** Nicolás Ariel · Duoc UC · **Repositorio:** https://github.com/nicolasarielcc/EFT_App_Mobil_I
 
 App Android nativa (**Kotlin, Jetpack Compose, Material 3, MVVM**) para que una pizzería gestione **pedidos, clientes y repartidores**, y para que sus **clientes consulten** sus pedidos. Integra lo trabajado en S1 (Kotlin), S2 (Android Studio, Gradle, animaciones) y S3 (arquitectura, Activities, Service, Content Provider, Receiver, Intents).
 

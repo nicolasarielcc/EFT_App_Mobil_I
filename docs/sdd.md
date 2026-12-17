@@ -221,6 +221,8 @@ Evaluación Final Transversal — Semana 9 · Desarrollo de Aplicaciones Móvile
 
 ## 6. Referencias técnicas
 
+- Repositorio del proyecto: https://github.com/nicolasarielcc/EFT_App_Mobil_I
+
 - Documentación de Android Developers: Jetpack Compose (animación, listas, estado), ViewModel, `StateFlow`, Notificaciones, Servicios en primer plano, Content Providers, Intents.
 - OWASP: Password Storage Cheat Sheet, Authentication Cheat Sheet, ASVS V2 (autenticación).
 - Guías del curso: Semanas 1–8 (resumidas en `docs/tecnicas.md`).
