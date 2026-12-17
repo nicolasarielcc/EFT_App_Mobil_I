@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Logotipo de la pizzería: pizza vista desde arriba (corteza, salsa, queso y pepperoni). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- corteza -->
+    <path
+        android:fillColor="#D9953F"
+        android:pathData="M60,60m-56,0a56,56 0,1 1,112 0a56,56 0,1 1,-112 0" />
+    <!-- salsa -->
+    <path
+        android:fillColor="#B71C1C"
+        android:pathData="M60,60m-48,0a48,48 0,1 1,96 0a48,48 0,1 1,-96 0" />
+    <!-- queso -->
+    <path
+        android:fillColor="#F9A825"
+        android:pathData="M60,60m-43,0a43,43 0,1 1,86 0a43,43 0,1 1,-86 0" />
+    <!-- pepperoni -->
+    <path
+        android:fillColor="#8E1B1B"
+        android:pathData="M42,40m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0" />
+    <path
+        android:fillColor="#8E1B1B"
+        android:pathData="M78,44m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0" />
+    <path
+        android:fillColor="#8E1B1B"
+        android:pathData="M60,70m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0" />
+    <path
+        android:fillColor="#8E1B1B"
+        android:pathData="M38,76m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0" />
+    <path
+        android:fillColor="#8E1B1B"
+        android:pathData="M84,78m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0" />
+    <!-- albahaca -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M58,34m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M72,60m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M48,60m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M64,90m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <!-- cortes -->
+    <path
+        android:strokeColor="#FFF3E0"
+        android:strokeWidth="1.5"
+        android:pathData="M60,17L60,103M17,60L103,60M29.6,29.6L90.4,90.4M90.4,29.6L29.6,90.4" />
+</vector>

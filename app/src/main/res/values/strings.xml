@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pizzería</string>
+    <string name="canal_seguimiento_nombre">Seguimiento de pedidos</string>
+    <string name="canal_seguimiento_descripcion">Notificación permanente mientras el servicio de seguimiento está activo.</string>
+    <string name="canal_alertas_nombre">Avisos de pedidos</string>
+    <string name="canal_alertas_descripcion">Avisos automáticos: pedido en camino, entrega próxima, atrasos, promociones, código de recuperación y sincronización Wi-Fi.</string>
+    <string name="permiso_leer_pedidos_nombre">Leer pedidos de la pizzería</string>
+    <string name="permiso_leer_pedidos_descripcion">Permite a la aplicación consultar la lista de pedidos, clientes y direcciones de entrega de la pizzería.</string>
+</resources>

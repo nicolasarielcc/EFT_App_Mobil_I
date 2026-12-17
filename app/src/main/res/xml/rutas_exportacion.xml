@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Carpeta de la caché que el FileProvider puede compartir (CSV de pedidos). -->
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <cache-path
+        name="exportaciones"
+        path="exportaciones/" />
+</paths>
