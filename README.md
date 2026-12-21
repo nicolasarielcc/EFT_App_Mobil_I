@@ -27,7 +27,7 @@ La pantalla de acceso las muestra con **Ver cuentas de prueba**. Los datos viven
 
 ## Capturas
 
-Generadas renderizando la UI real con los gráficos nativos de Robolectric (el entorno de desarrollo no tenía emulador con KVM). Índice en [`docs/evidencias/`](docs/evidencias/).
+Generadas renderizando la UI real con los gráficos nativos de Robolectric; `18_notificaciones_emulador.png` es una captura real de la app en un emulador Android 15 (API 35). Índice en [`docs/evidencias/`](docs/evidencias/).
 
 | Acceso | Error genérico | Recuperación |
 |:--:|:--:|:--:|
@@ -57,8 +57,8 @@ Generadas renderizando la UI real con los gráficos nativos de Robolectric (el e
 | 6 | Efectos visuales | 10 | *Fade in/out* entre Activities (`res/anim`), de formularios, mensajes, pasos y pestañas; `animateItem()` en listas. Solo opacidad/posición. |
 | 7 | Manejo de errores | 10 | `Result`/`ErrorAuth`, captura de excepciones inesperadas en el ViewModel, validación en tiempo real, confirmaciones, recursos ajenos "no disponibles". |
 | 8 | Optimización | 5 | `key` en listas, `remember(claves)`, hash fuera del hilo principal, reloj de UI de 15 s, estado inmutable, una sola instancia del repositorio. |
-| 9 | Video | 10 | Guion en [`docs/guion_presentacion.md`](docs/guion_presentacion.md) y apoyo en [`docs/presentacion.html`](docs/presentacion.html). **El video debe grabarse en Kaltura.** |
-| 10 | Organización, documentación y APK | 5 | KDoc, este README, `docs/` (técnicas, metodología, SDD), APK y ZIP. |
+| 9 | Video | 10 | Guion cronometrado (9:00) en [`docs/guion_presentacion.md`](docs/guion_presentacion.md) y 16 diapositivas en [`docs/presentacion.html`](docs/presentacion.html) que recorren los 10 criterios (tabla de cobertura en la diapositiva 15). **El video debe grabarse en Kaltura.** |
+| 10 | Organización, documentación y APK | 5 | KDoc, este README, `docs/` (técnicas, guion, presentación y evidencias), APK y ZIP. |
 
 ## Requisitos y ejecución
 
@@ -84,7 +84,7 @@ EFT_App_Mobil_I/
 ├── ui/           Pantallas Compose, ViewModels (Acceso, Pizzeria), tema, componentes
 ├── datos/        Modelo, reglas (filtros, alertas, promociones), autenticación y repositorios (Kotlin/JVM puro)
 ├── utilidades/   Validaciones, seguridad (hash), formato (Kotlin/JVM puro)
-└── docs/         SDD (tecnicas.md, metodologia.md, sdd.md), guion, presentación, evidencias
+└── docs/         tecnicas.md, guion, presentación (HTML y PDF), evidencias
 ```
 
 - `PizzeriaApp` conserva **una sola instancia** del repositorio y de la sesión; Activities, Service, Provider y Receiver ven los mismos datos.
@@ -119,5 +119,5 @@ Para regenerar las capturas: `CAPTURAS_DIR=$PWD/docs/evidencias ./gradlew :app:t
 - **Datos y cuentas en memoria**: se reinician al cerrar. Mejora: Room/SQLite y un backend que guarde los hashes.
 - **Sin servidor de correo ni FCM**: el código de recuperación y los avisos a clientes se entregan como notificaciones locales en el mismo dispositivo. Mejora: correo/SMS y Firebase Cloud Messaging.
 - **Sin sesión persistente ni caducidad por inactividad.**
-- **Verificación**: automatizada (Robolectric/Compose) y capturas renderizadas; no se probó en un emulador ni dispositivo físico, porque el entorno de desarrollo no tenía aceleración KVM. Conviene instalar el APK en un dispositivo antes de grabar el video.
+- **Verificación**: automatizada (Robolectric/Compose) y capturas renderizadas; además se instaló el APK en un emulador Android 15 (API 35) y se comprobó el acceso, la navegación y la notificación «Tu pedido #2 está en camino». No se probó en un dispositivo físico: conviene instalar el APK en uno antes de grabar el video.
 - El APK es de *debug* (firmado con la clave de depuración); `release` no se minimizó (R8) para no entregar sin probarlo en dispositivo.
